@@ -2,7 +2,7 @@
 
 This is just a simple demo for my Requirements Engineering class. We needed to present on our documentation and requirements of our chosen project and in that presentation, we needed visuals. I took one step further and decided to make a "working" demo.
 
-https://johngawlinski.github.io/card_tracker_app/?utm_source=chatgpt.com
+https://johngawlinski.github.io/card_tracker_app/?.com
 
 ## Getting Started
 
